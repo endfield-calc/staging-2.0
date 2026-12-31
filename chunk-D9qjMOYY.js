@@ -1,0 +1,1 @@
+import"./chunk-zSsmmLLa.js";var o=[{path:`list`,loadComponent:()=>import(`./chunk-CFzsZQv7.js`).then(t=>t.BaseResults)},{path:`flow`,loadComponent:()=>import(`./chunk-DDSNYlK-.js`).then(t=>t.Flow)},{path:`data`,loadChildren:()=>import(`./chunk-CFwg9hvx.js`).then(t=>t.routes)}];export{o as routes};

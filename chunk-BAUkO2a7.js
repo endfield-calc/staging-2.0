@@ -1,0 +1,1 @@
+import{m as Ua,s as L}from"./chunk-BwBNc-Op.js";function e(){return Ua().on(`zoom`,function({transform:t}){L(this).selectChildren(`g`).attr(`transform`,t.toString())})}var i=Symbol(`linkMaterial`);export{i as n,e as t};
